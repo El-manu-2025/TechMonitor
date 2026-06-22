@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechMonitor | Consola de Monitoreo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <h2>TechMonitor</h2>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section class="hero-content">
+      <div>
+        <p class="badge">Startup tecnológica multicloud</p>
+        <h1>Consola de monitoreo para servicios digitales</h1>
+        <p>
+          Visualiza el estado de tus servicios, revisa métricas importantes
+          y prepara tu infraestructura para una futura conexión con APIs.
+        </p>
+        <a class="btn" href="#contacto">Solicitar información</a>
+      </div>
+
+      <div class="panel">
+        <h3>Estado de servicios</h3>
+        <div class="status ok">API Gateway <span>Operativo</span></div>
+        <div class="status warning">Base de Datos <span>En revisión</span></div>
+        <div class="status ok">Front-End <span>Activo</span></div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="cards">
+      <article>
+        <h3>Monitoreo</h3>
+        <p>Supervisa servicios tecnológicos con indicadores claros.</p>
+      </article>
+      <article>
+        <h3>Catálogo</h3>
+        <p>Presenta soluciones digitales de forma profesional.</p>
+      </article>
+      <article>
+        <h3>Multicloud</h3>
+        <p>Preparado para conectarse a un Back-End en otra nube.</p>
+      </article>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2>Formulario de contacto</h2>
+      <p>Este formulario solo valida datos y simula el envío para una futura API.</p>
+
+      <form id="contactForm">
+        <input type="text" id="nombre" placeholder="Nombre" />
+        <input type="email" id="correo" placeholder="Correo electrónico" />
+        <textarea id="mensaje" placeholder="Mensaje"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>TechMonitor © 2026 - Front-End estático desplegado en Netlify</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
